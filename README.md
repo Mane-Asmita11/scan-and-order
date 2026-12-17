@@ -120,4 +120,4 @@ To point the frontend at a deployed backend, set `VITE_API_URL` to the backend's
 
 ## Author
 
-Built by _your name_ as a personal project to practise the MERN stack.
+Built by Asmita Mane as a personal project to practise the MERN stack.
